@@ -1,0 +1,11 @@
+/home/tuibui/pbl_fujikura/build/detect_pkg/CMakeFiles/uninstall.dir
+/home/tuibui/pbl_fujikura/build/detect_pkg/CMakeFiles/detect_pkg_uninstall.dir
+/home/tuibui/pbl_fujikura/build/detect_pkg/CMakeFiles/detect_node.dir
+/home/tuibui/pbl_fujikura/build/detect_pkg/CMakeFiles/serial_bridge_node.dir
+/home/tuibui/pbl_fujikura/build/detect_pkg/CMakeFiles/test.dir
+/home/tuibui/pbl_fujikura/build/detect_pkg/CMakeFiles/edit_cache.dir
+/home/tuibui/pbl_fujikura/build/detect_pkg/CMakeFiles/rebuild_cache.dir
+/home/tuibui/pbl_fujikura/build/detect_pkg/CMakeFiles/list_install_components.dir
+/home/tuibui/pbl_fujikura/build/detect_pkg/CMakeFiles/install.dir
+/home/tuibui/pbl_fujikura/build/detect_pkg/CMakeFiles/install/local.dir
+/home/tuibui/pbl_fujikura/build/detect_pkg/CMakeFiles/install/strip.dir

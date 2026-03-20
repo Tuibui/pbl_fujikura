@@ -1,0 +1,4 @@
+Invoking command in '/home/tuibui/pbl_fujikura/build/detect_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tuibui/pbl_fujikura/build/detect_pkg -- -j16 -l16
+Invoked command in '/home/tuibui/pbl_fujikura/build/detect_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tuibui/pbl_fujikura/build/detect_pkg -- -j16 -l16
+Invoking command in '/home/tuibui/pbl_fujikura/build/detect_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tuibui/pbl_fujikura/build/detect_pkg
+Invoked command in '/home/tuibui/pbl_fujikura/build/detect_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tuibui/pbl_fujikura/build/detect_pkg

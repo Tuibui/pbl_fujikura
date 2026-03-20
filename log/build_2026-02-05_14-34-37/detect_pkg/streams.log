@@ -1,0 +1,25 @@
+[0.009s] Invoking command in '/home/tuibui/pbl_fujikura/build/detect_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tuibui/pbl_fujikura/build/detect_pkg -- -j16 -l16
+[0.075s] [ 50%] [32mBuilding CXX object CMakeFiles/detect_node.dir/src/detect_node.cpp.o[0m
+[4.906s] [100%] [32m[1mLinking CXX executable detect_node[0m
+[5.577s] [100%] Built target detect_node
+[5.589s] Invoked command in '/home/tuibui/pbl_fujikura/build/detect_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tuibui/pbl_fujikura/build/detect_pkg -- -j16 -l16
+[5.600s] Invoking command in '/home/tuibui/pbl_fujikura/build/detect_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tuibui/pbl_fujikura/build/detect_pkg
+[5.608s] -- Install configuration: ""
+[5.609s] -- Installing: /home/tuibui/pbl_fujikura/install/detect_pkg/lib/detect_pkg/detect_node
+[5.610s] -- Set non-toolchain portion of runtime path of "/home/tuibui/pbl_fujikura/install/detect_pkg/lib/detect_pkg/detect_node" to ""
+[5.610s] -- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/ament_index/resource_index/package_run_dependencies/detect_pkg
+[5.611s] -- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/ament_index/resource_index/parent_prefix_path/detect_pkg
+[5.611s] -- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/environment/ament_prefix_path.sh
+[5.611s] -- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/environment/ament_prefix_path.dsv
+[5.611s] -- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/environment/path.sh
+[5.611s] -- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/environment/path.dsv
+[5.611s] -- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/local_setup.bash
+[5.611s] -- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/local_setup.sh
+[5.611s] -- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/local_setup.zsh
+[5.611s] -- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/local_setup.dsv
+[5.611s] -- Installing: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/package.dsv
+[5.611s] -- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/ament_index/resource_index/packages/detect_pkg
+[5.612s] -- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/cmake/detect_pkgConfig.cmake
+[5.612s] -- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/cmake/detect_pkgConfig-version.cmake
+[5.612s] -- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/package.xml
+[5.613s] Invoked command in '/home/tuibui/pbl_fujikura/build/detect_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tuibui/pbl_fujikura/build/detect_pkg

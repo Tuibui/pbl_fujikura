@@ -1,0 +1,7 @@
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:[m[K In member function ‘[01m[Kvoid DetectNode::[01;32m[Kprocess_frame[m[K()[m[K’:
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:174:43:[m[K [01;31m[Kerror: [m[Kunable to find numeric literal operator ‘[01m[Koperator""ae[m[K’
+  174 |                         0.6, {0,255,255}, [01;31m[K2ae[m[K
+      |                                           [01;31m[K^~~[m[K
+gmake[2]: *** [CMakeFiles/detect_node.dir/build.make:76: CMakeFiles/detect_node.dir/src/detect_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/detect_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

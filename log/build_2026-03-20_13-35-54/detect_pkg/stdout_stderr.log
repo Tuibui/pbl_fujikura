@@ -1,0 +1,28 @@
+[ 25%] [32mBuilding CXX object CMakeFiles/detect_node.dir/src/detect_node.cpp.o[0m
+[ 75%] Built target serial_bridge_node
+[100%] [32m[1mLinking CXX executable detect_node[0m
+[100%] Built target detect_node
+-- Install configuration: ""
+-- Installing: /home/tuibui/pbl_fujikura/install/detect_pkg/lib/detect_pkg/detect_node
+-- Set non-toolchain portion of runtime path of "/home/tuibui/pbl_fujikura/install/detect_pkg/lib/detect_pkg/detect_node" to ""
+-- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/lib/detect_pkg/serial_bridge_node
+-- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/launch
+-- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/launch/detect_system.launch.py
+-- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/include/
+-- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/include//detect_pkg
+-- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/include//httplib.h
+-- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/ament_index/resource_index/package_run_dependencies/detect_pkg
+-- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/ament_index/resource_index/parent_prefix_path/detect_pkg
+-- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/environment/ament_prefix_path.sh
+-- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/environment/path.sh
+-- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/environment/path.dsv
+-- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/local_setup.bash
+-- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/local_setup.sh
+-- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/local_setup.zsh
+-- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/local_setup.dsv
+-- Installing: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/package.dsv
+-- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/ament_index/resource_index/packages/detect_pkg
+-- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/cmake/detect_pkgConfig.cmake
+-- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/cmake/detect_pkgConfig-version.cmake
+-- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/package.xml

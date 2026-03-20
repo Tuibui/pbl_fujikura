@@ -1,0 +1,200 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/detect_node.dir/src/detect_node.cpp.o[0m
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:[m[K In function ‘[01m[Kvoid[01;32m[K process_frame[m[K()[m[K’:
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:3:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv[m[K’ has not been declared
+    3 |     [01;31m[Kcv[m[K::Mat frame;
+      |     [01;31m[K^~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:4:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kcap_[m[K’ was not declared in this scope
+    4 |     if (![01;31m[Kcap_[m[K.read(frame) || frame.empty())
+      |          [01;31m[K^~~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:4:20:[m[K [01;31m[Kerror: [m[K‘[01m[Kframe[m[K’ was not declared in this scope
+    4 |     if (!cap_.read([01;31m[Kframe[m[K) || frame.empty())
+      |                    [01;31m[K^~~~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:7:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kframe[m[K’ was not declared in this scope
+    7 |     int h = [01;31m[Kframe[m[K.rows;
+      |             [01;31m[K^~~~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:15:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv[m[K’ has not been declared
+   15 |     [01;31m[Kcv[m[K::Mat hsv, mask;
+      |     [01;31m[K^~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:16:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv[m[K’ has not been declared
+   16 |     [01;31m[Kcv[m[K::cvtColor(frame, hsv, cv::COLOR_BGR2HSV);
+      |     [01;31m[K^~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:16:25:[m[K [01;31m[Kerror: [m[K‘[01m[Khsv[m[K’ was not declared in this scope
+   16 |     cv::cvtColor(frame, [01;31m[Khsv[m[K, cv::COLOR_BGR2HSV);
+      |                         [01;31m[K^~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:16:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv[m[K’ has not been declared
+   16 |     cv::cvtColor(frame, hsv, [01;31m[Kcv[m[K::COLOR_BGR2HSV);
+      |                              [01;31m[K^~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:17:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv[m[K’ has not been declared
+   17 |     [01;31m[Kcv[m[K::inRange(hsv,
+      |     [01;31m[K^~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:18:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv[m[K’ has not been declared
+   18 |                 [01;31m[Kcv[m[K::Scalar(5, 100, 100),
+      |                 [01;31m[K^~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:19:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv[m[K’ has not been declared
+   19 |                 [01;31m[Kcv[m[K::Scalar(35, 255, 255),
+      |                 [01;31m[K^~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:20:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kmask[m[K’ was not declared in this scope
+   20 |                 [01;31m[Kmask[m[K);
+      |                 [01;31m[K^~~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:22:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv[m[K’ has not been declared
+   22 |     [01;31m[Kcv[m[K::morphologyEx(mask, mask, cv::MORPH_CLOSE,
+      |     [01;31m[K^~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:22:34:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv[m[K’ has not been declared
+   22 |     cv::morphologyEx(mask, mask, [01;31m[Kcv[m[K::MORPH_CLOSE,
+      |                                  [01;31m[K^~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:23:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv[m[K’ has not been declared
+   23 |         [01;31m[Kcv[m[K::getStructuringElement(cv::MORPH_RECT, {5, 5}));
+      |         [01;31m[K^~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:23:35:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv[m[K’ has not been declared
+   23 |         cv::getStructuringElement([01;31m[Kcv[m[K::MORPH_RECT, {5, 5}));
+      |                                   [01;31m[K^~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:26:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv[m[K’ has not been declared
+   26 |     [01;31m[Kcv[m[K::Mat mask_res;
+      |     [01;31m[K^~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:27:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv[m[K’ has not been declared
+   27 |     [01;31m[Kcv[m[K::cvtColor(mask, mask_res, cv::COLOR_GRAY2BGR);
+      |     [01;31m[K^~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:27:24:[m[K [01;31m[Kerror: [m[K‘[01m[Kmask_res[m[K’ was not declared in this scope
+   27 |     cv::cvtColor(mask, [01;31m[Kmask_res[m[K, cv::COLOR_GRAY2BGR);
+      |                        [01;31m[K^~~~~~~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:27:34:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv[m[K’ has not been declared
+   27 |     cv::cvtColor(mask, mask_res, [01;31m[Kcv[m[K::COLOR_GRAY2BGR);
+      |                                  [01;31m[K^~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:29:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kvector[m[K’ is not a member of ‘[01m[Kstd[m[K’
+   29 |     std::[01;31m[Kvector[m[K<std::vector<cv::Point>> contours;
+      |          [01;31m[K^~~~~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:1:1:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::vector[m[K’ is defined in header ‘[01m[K<vector>[m[K’; did you forget to ‘[01m[K#include <vector>[m[K’?
+  +++ |+[32m[K#include <vector>[m[K
+    1 | void process_frame()
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:29:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kvector[m[K’ is not a member of ‘[01m[Kstd[m[K’
+   29 |     std::vector<std::[01;31m[Kvector[m[K<cv::Point>> contours;
+      |                      [01;31m[K^~~~~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:29:22:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::vector[m[K’ is defined in header ‘[01m[K<vector>[m[K’; did you forget to ‘[01m[K#include <vector>[m[K’?
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:29:29:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv[m[K’ has not been declared
+   29 |     std::vector<std::vector<[01;31m[Kcv[m[K::Point>> contours;
+      |                             [01;31m[K^~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:29:41:[m[K [01;31m[Kerror: [m[K‘[01m[Kcontours[m[K’ was not declared in this scope
+   29 |     std::vector<std::vector<cv::Point>> [01;31m[Kcontours[m[K;
+      |                                         [01;31m[K^~~~~~~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:30:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv[m[K’ has not been declared
+   30 |     [01;31m[Kcv[m[K::findContours(mask, contours,
+      |     [01;31m[K^~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:31:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv[m[K’ has not been declared
+   31 |         [01;31m[Kcv[m[K::RETR_EXTERNAL, cv::CHAIN_APPROX_SIMPLE);
+      |         [01;31m[K^~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:31:28:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv[m[K’ has not been declared
+   31 |         cv::RETR_EXTERNAL, [01;31m[Kcv[m[K::CHAIN_APPROX_SIMPLE);
+      |                            [01;31m[K^~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:34:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv[m[K’ has not been declared
+   34 |     [01;31m[Kcv[m[K::RotatedRect target_rect;
+      |     [01;31m[K^~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:38:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv[m[K’ has not been declared
+   38 |         if ([01;31m[Kcv[m[K::contourArea(cnt) > 800) {
+      |             [01;31m[K^~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:39:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv[m[K’ has not been declared
+   39 |             auto rect = [01;31m[Kcv[m[K::minAreaRect(cnt);
+      |                         [01;31m[K^~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:43:36:[m[K [01;31m[Kerror: [m[K‘[01m[Kabs[m[K’ is not a member of ‘[01m[Kstd[m[K’
+   43 |                 double dist = std::[01;31m[Kabs[m[K(ix - cx_screen);
+      |                                    [01;31m[K^~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:46:21:[m[K [01;31m[Kerror: [m[K‘[01m[Ktarget_rect[m[K’ was not declared in this scope
+   46 |                     [01;31m[Ktarget_rect[m[K = rect;
+      |                     [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:54:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv[m[K’ has not been declared
+   54 |     [01;31m[Kcv[m[K::line(mask_res, {cx_screen, 0}, {cx_screen, h}, {255,255,0}, 2);
+      |     [01;31m[K^~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:55:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv[m[K’ has not been declared
+   55 |     [01;31m[Kcv[m[K::line(mask_res,
+      |     [01;31m[K^~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:62:35:[m[K [01;31m[Kerror: [m[K‘[01m[Ktarget_rect[m[K’ was not declared in this scope
+   62 |         int ix = static_cast<int>([01;31m[Ktarget_rect[m[K.center.x);
+      |                                   [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:65:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv[m[K’ has not been declared
+   65 |         [01;31m[Kcv[m[K::Point2f pts[4];
+      |         [01;31m[K^~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:66:28:[m[K [01;31m[Kerror: [m[K‘[01m[Kpts[m[K’ was not declared in this scope
+   66 |         target_rect.points([01;31m[Kpts[m[K);
+      |                            [01;31m[K^~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:68:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv[m[K’ has not been declared
+   68 |             [01;31m[Kcv[m[K::line(mask_res, pts[i], pts[(i+1)%4], {0,255,0}, 2);
+      |             [01;31m[K^~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:70:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv[m[K’ has not been declared
+   70 |         [01;31m[Kcv[m[K::circle(mask_res, {ix, iy}, 6, {0,0,255}, -1);
+      |         [01;31m[K^~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:73:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kis_object_on_right_[m[K’ was not declared in this scope
+   73 |             [01;31m[Kis_object_on_right_[m[K = true;
+      |             [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:76:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kcount_[m[K’ was not declared in this scope
+   76 |         if ([01;31m[Kcount_[m[K < 4) {
+      |             [01;31m[K^~~~~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:77:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kis_object_on_right_[m[K’ was not declared in this scope
+   77 |             if ([01;31m[Kis_object_on_right_[m[K) {
+      |                 [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:79:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv[m[K’ has not been declared
+   79 |                     [01;31m[Kcv[m[K::putText(mask_res, "READY",
+      |                     [01;31m[K^~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:81:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv[m[K’ has not been declared
+   81 |                         [01;31m[Kcv[m[K::FONT_HERSHEY_SIMPLEX,
+      |                         [01;31m[K^~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:88:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kstd_msgs[m[K’ has not been declared
+   88 |                     [01;31m[Kstd_msgs[m[K::msg::Int32 msg;
+      |                     [01;31m[K^~~~~~~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:89:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kmsg[m[K’ was not declared in this scope
+   89 |                     [01;31m[Kmsg[m[K.data = count_;
+      |                     [01;31m[K^~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:90:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kcount_pub_[m[K’ was not declared in this scope
+   90 |                     [01;31m[Kcount_pub_[m[K->publish(msg);
+      |                     [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:96:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kis_object_on_right_[m[K’ was not declared in this scope
+   96 |             if ([01;31m[Kis_object_on_right_[m[K) {
+      |                 [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:99:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kstd_msgs[m[K’ has not been declared
+   99 |                 [01;31m[Kstd_msgs[m[K::msg::Int32 msg;
+      |                 [01;31m[K^~~~~~~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:100:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kmsg[m[K’ was not declared in this scope
+  100 |                 [01;31m[Kmsg[m[K.data = offset_px;
+      |                 [01;31m[K^~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:101:17:[m[K [01;31m[Kerror: [m[K‘[01m[Koffset_pub_[m[K’ was not declared in this scope; did you mean ‘[01m[Koffset_px[m[K’?
+  101 |                 [01;31m[Koffset_pub_[m[K->publish(msg);
+      |                 [01;31m[K^~~~~~~~~~~[m[K
+      |                 [32m[Koffset_px[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:103:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv[m[K’ has not been declared
+  103 |                 [01;31m[Kcv[m[K::line(mask_res,
+      |                 [01;31m[K^~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:107:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv[m[K’ has not been declared
+  107 |                 [01;31m[Kcv[m[K::putText(mask_res,
+      |                 [01;31m[K^~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:108:39:[m[K [01;31m[Kerror: [m[K‘[01m[Kto_string[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  108 |                     "Offset: " + std::[01;31m[Kto_string[m[K(offset_px) + " px",
+      |                                       [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:1:1:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::to_string[m[K’ is defined in header ‘[01m[K<string>[m[K’; did you forget to ‘[01m[K#include <string>[m[K’?
+  +++ |+[32m[K#include <string>[m[K
+    1 | void process_frame()
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:110:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv[m[K’ has not been declared
+  110 |                     [01;31m[Kcv[m[K::FONT_HERSHEY_SIMPLEX,
+      |                     [01;31m[K^~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:116:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kis_object_on_right_[m[K’ was not declared in this scope
+  116 |         [01;31m[Kis_object_on_right_[m[K = false;
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:120:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv[m[K’ has not been declared
+  120 |     [01;31m[Kcv[m[K::putText(mask_res,
+      |     [01;31m[K^~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:121:26:[m[K [01;31m[Kerror: [m[K‘[01m[Kto_string[m[K’ is not a member of ‘[01m[Kstd[m[K’
+  121 |         "COUNT: " + std::[01;31m[Kto_string[m[K(count_),
+      |                          [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:121:26:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::to_string[m[K’ is defined in header ‘[01m[K<string>[m[K’; did you forget to ‘[01m[K#include <string>[m[K’?
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:121:36:[m[K [01;31m[Kerror: [m[K‘[01m[Kcount_[m[K’ was not declared in this scope
+  121 |         "COUNT: " + std::to_string([01;31m[Kcount_[m[K),
+      |                                    [01;31m[K^~~~~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:123:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv[m[K’ has not been declared
+  123 |         [01;31m[Kcv[m[K::FONT_HERSHEY_SIMPLEX,
+      |         [01;31m[K^~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:126:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv[m[K’ has not been declared
+  126 |     [01;31m[Kcv[m[K::imshow("detect_node (MASK)", mask_res);
+      |     [01;31m[K^~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:127:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv[m[K’ has not been declared
+  127 |     [01;31m[Kcv[m[K::waitKey(1);
+      |     [01;31m[K^~[m[K
+gmake[2]: *** [CMakeFiles/detect_node.dir/build.make:76: CMakeFiles/detect_node.dir/src/detect_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/detect_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

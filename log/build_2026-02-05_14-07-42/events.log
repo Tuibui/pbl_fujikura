@@ -1,0 +1,122 @@
+[0.000000] (-) TimerEvent: {}
+[0.000616] (detect_pkg) JobQueued: {'identifier': 'detect_pkg', 'dependencies': OrderedDict()}
+[0.000649] (detect_pkg) JobStarted: {'identifier': 'detect_pkg'}
+[0.007603] (detect_pkg) JobProgress: {'identifier': 'detect_pkg', 'progress': 'cmake'}
+[0.008251] (detect_pkg) JobProgress: {'identifier': 'detect_pkg', 'progress': 'build'}
+[0.008779] (detect_pkg) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/tuibui/pbl_fujikura/build/detect_pkg', '--', '-j16', '-l16'], 'cwd': '/home/tuibui/pbl_fujikura/build/detect_pkg', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'tuibui', 'XDG_SESSION_TYPE': 'x11', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/usr/local/cuda-12.8/lib64:', 'HOME': '/home/tuibui', 'OLDPWD': '/home/tuibui', 'DESKTOP_SESSION': 'ubuntu', 'NVM_BIN': '/home/tuibui/.nvm/versions/node/v20.20.0/bin', 'NVM_INC': '/home/tuibui/.nvm/versions/node/v20.20.0/include/node', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2674', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'NVM_DIR': '/home/tuibui/.nvm', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/tuibui/pbl_fujikura/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'tuibui', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'tuibui', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/bin:/home/tuibui/.nvm/versions/node/v20.20.0/bin:/usr/local/cuda-12.8/bin:/home/tuibui/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/tuibui-ASUS-TUF-Gaming-A15-FA506IC-FA506IC:@/tmp/.ICE-unix/2642,unix/tuibui-ASUS-TUF-Gaming-A15-FA506IC-FA506IC:/tmp/.ICE-unix/2642', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/0eb6e19f_7a89_4caf_b51a_78080dafad3d', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.107', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/tuibui/pbl_fujikura/install/detect_pkg:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/tuibui/pbl_fujikura/build/detect_pkg', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'NVM_CD_FLAGS': '', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/tuibui/pbl_fujikura/install/detect_pkg:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.035566] (detect_pkg) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.099762] (-) TimerEvent: {}
+[0.200039] (-) TimerEvent: {}
+[0.233752] (detect_pkg) StdoutLine: {'line': b'-- Found rclcpp: 28.1.12 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[0.258741] (detect_pkg) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[0.266887] (detect_pkg) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[0.276892] (detect_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.288647] (detect_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.300164] (-) TimerEvent: {}
+[0.344505] (detect_pkg) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[0.345372] (detect_pkg) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.400318] (-) TimerEvent: {}
+[0.410317] (detect_pkg) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.467894] (detect_pkg) StdoutLine: {'line': b'-- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)\n'}
+[0.491793] (detect_pkg) StdoutLine: {'line': b'-- Found PkgConfig: /usr/bin/pkg-config (found version "1.8.1") \n'}
+[0.492567] (detect_pkg) StdoutLine: {'line': b"-- Checking for modules 'gstreamer-1.0;gstreamer-video-1.0;gstreamer-app-1.0'\n"}
+[0.500440] (-) TimerEvent: {}
+[0.533124] (detect_pkg) StdoutLine: {'line': b'--   Found gstreamer-1.0, version 1.24.2\n'}
+[0.550713] (detect_pkg) StdoutLine: {'line': b'--   Found gstreamer-video-1.0, version 1.24.2\n'}
+[0.566653] (detect_pkg) StdoutLine: {'line': b'--   Found gstreamer-app-1.0, version 1.24.2\n'}
+[0.600593] (-) TimerEvent: {}
+[0.634107] (detect_pkg) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[0.700770] (-) TimerEvent: {}
+[0.719253] (detect_pkg) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[0.719576] (detect_pkg) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[0.719726] (detect_pkg) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[0.719911] (detect_pkg) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[0.720652] (detect_pkg) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[0.720872] (detect_pkg) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[0.721073] (detect_pkg) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[0.721592] (detect_pkg) StdoutLine: {'line': b'-- Configuring done (0.7s)\n'}
+[0.735860] (detect_pkg) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[0.739900] (detect_pkg) StdoutLine: {'line': b'-- Build files have been written to: /home/tuibui/pbl_fujikura/build/detect_pkg\n'}
+[0.787126] (detect_pkg) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/detect_node.dir/src/detect_node.cpp.o\x1b[0m\n'}
+[0.800907] (-) TimerEvent: {}
+[0.901323] (-) TimerEvent: {}
+[1.001704] (-) TimerEvent: {}
+[1.102046] (-) TimerEvent: {}
+[1.202463] (-) TimerEvent: {}
+[1.302883] (-) TimerEvent: {}
+[1.403276] (-) TimerEvent: {}
+[1.503676] (-) TimerEvent: {}
+[1.604045] (-) TimerEvent: {}
+[1.704492] (-) TimerEvent: {}
+[1.804875] (-) TimerEvent: {}
+[1.905326] (-) TimerEvent: {}
+[2.005756] (-) TimerEvent: {}
+[2.106182] (-) TimerEvent: {}
+[2.206630] (-) TimerEvent: {}
+[2.307058] (-) TimerEvent: {}
+[2.407511] (-) TimerEvent: {}
+[2.507931] (-) TimerEvent: {}
+[2.608292] (-) TimerEvent: {}
+[2.708604] (-) TimerEvent: {}
+[2.809003] (-) TimerEvent: {}
+[2.909387] (-) TimerEvent: {}
+[3.009799] (-) TimerEvent: {}
+[3.110225] (-) TimerEvent: {}
+[3.210679] (-) TimerEvent: {}
+[3.311074] (-) TimerEvent: {}
+[3.411446] (-) TimerEvent: {}
+[3.511806] (-) TimerEvent: {}
+[3.612124] (-) TimerEvent: {}
+[3.712513] (-) TimerEvent: {}
+[3.812882] (-) TimerEvent: {}
+[3.913258] (-) TimerEvent: {}
+[4.013626] (-) TimerEvent: {}
+[4.113953] (-) TimerEvent: {}
+[4.214302] (-) TimerEvent: {}
+[4.314715] (-) TimerEvent: {}
+[4.415105] (-) TimerEvent: {}
+[4.515465] (-) TimerEvent: {}
+[4.615798] (-) TimerEvent: {}
+[4.716135] (-) TimerEvent: {}
+[4.816496] (-) TimerEvent: {}
+[4.916840] (-) TimerEvent: {}
+[5.017205] (-) TimerEvent: {}
+[5.117566] (-) TimerEvent: {}
+[5.217919] (-) TimerEvent: {}
+[5.318312] (-) TimerEvent: {}
+[5.418715] (-) TimerEvent: {}
+[5.519067] (-) TimerEvent: {}
+[5.619459] (-) TimerEvent: {}
+[5.632404] (detect_pkg) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable detect_node\x1b[0m\n'}
+[5.719651] (-) TimerEvent: {}
+[5.820052] (-) TimerEvent: {}
+[5.920371] (-) TimerEvent: {}
+[6.020577] (-) TimerEvent: {}
+[6.120896] (-) TimerEvent: {}
+[6.221304] (-) TimerEvent: {}
+[6.316678] (detect_pkg) StdoutLine: {'line': b'[100%] Built target detect_node\n'}
+[6.321465] (-) TimerEvent: {}
+[6.330146] (detect_pkg) CommandEnded: {'returncode': 0}
+[6.331038] (detect_pkg) JobProgress: {'identifier': 'detect_pkg', 'progress': 'install'}
+[6.341210] (detect_pkg) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/tuibui/pbl_fujikura/build/detect_pkg'], 'cwd': '/home/tuibui/pbl_fujikura/build/detect_pkg', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'tuibui', 'XDG_SESSION_TYPE': 'x11', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/usr/local/cuda-12.8/lib64:', 'HOME': '/home/tuibui', 'OLDPWD': '/home/tuibui', 'DESKTOP_SESSION': 'ubuntu', 'NVM_BIN': '/home/tuibui/.nvm/versions/node/v20.20.0/bin', 'NVM_INC': '/home/tuibui/.nvm/versions/node/v20.20.0/include/node', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2674', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'NVM_DIR': '/home/tuibui/.nvm', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/tuibui/pbl_fujikura/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'tuibui', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'tuibui', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/bin:/home/tuibui/.nvm/versions/node/v20.20.0/bin:/usr/local/cuda-12.8/bin:/home/tuibui/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/tuibui-ASUS-TUF-Gaming-A15-FA506IC-FA506IC:@/tmp/.ICE-unix/2642,unix/tuibui-ASUS-TUF-Gaming-A15-FA506IC-FA506IC:/tmp/.ICE-unix/2642', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/0eb6e19f_7a89_4caf_b51a_78080dafad3d', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.107', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/tuibui/pbl_fujikura/install/detect_pkg:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/tuibui/pbl_fujikura/build/detect_pkg', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'NVM_CD_FLAGS': '', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/tuibui/pbl_fujikura/install/detect_pkg:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[6.349685] (detect_pkg) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[6.349978] (detect_pkg) StdoutLine: {'line': b'-- Installing: /home/tuibui/pbl_fujikura/install/detect_pkg/lib/detect_pkg/detect_node\n'}
+[6.351550] (detect_pkg) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/tuibui/pbl_fujikura/install/detect_pkg/lib/detect_pkg/detect_node" to ""\n'}
+[6.351686] (detect_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/ament_index/resource_index/package_run_dependencies/detect_pkg\n'}
+[6.351765] (detect_pkg) StdoutLine: {'line': b'-- Installing: /home/tuibui/pbl_fujikura/install/detect_pkg/share/ament_index/resource_index/parent_prefix_path/detect_pkg\n'}
+[6.351897] (detect_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/environment/ament_prefix_path.sh\n'}
+[6.351978] (detect_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/environment/ament_prefix_path.dsv\n'}
+[6.352050] (detect_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/environment/path.sh\n'}
+[6.352194] (detect_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/environment/path.dsv\n'}
+[6.352323] (detect_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/local_setup.bash\n'}
+[6.352395] (detect_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/local_setup.sh\n'}
+[6.352469] (detect_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/local_setup.zsh\n'}
+[6.352550] (detect_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/local_setup.dsv\n'}
+[6.352622] (detect_pkg) StdoutLine: {'line': b'-- Installing: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/package.dsv\n'}
+[6.352695] (detect_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/ament_index/resource_index/packages/detect_pkg\n'}
+[6.352825] (detect_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/cmake/detect_pkgConfig.cmake\n'}
+[6.352899] (detect_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/cmake/detect_pkgConfig-version.cmake\n'}
+[6.352967] (detect_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/tuibui/pbl_fujikura/install/detect_pkg/share/detect_pkg/package.xml\n'}
+[6.354582] (detect_pkg) CommandEnded: {'returncode': 0}
+[6.366987] (detect_pkg) JobEnded: {'identifier': 'detect_pkg', 'rc': 0}
+[6.368132] (-) EventReactorShutdown: {}

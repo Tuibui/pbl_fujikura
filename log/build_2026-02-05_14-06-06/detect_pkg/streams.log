@@ -1,0 +1,10 @@
+[0.009s] Invoking command in '/home/tuibui/pbl_fujikura/build/detect_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tuibui/pbl_fujikura/build/detect_pkg -- -j16 -l16
+[0.078s] [ 50%] [32mBuilding CXX object CMakeFiles/detect_node.dir/src/detect_node.cpp.o[0m
+[0.400s] [01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:5:10:[m[K [01;31m[Kfatal error: [m[Kgst/gst.h: No such file or directory
+[0.400s]     5 | #include [01;31m[K<gst/gst.h>[m[K
+[0.400s]       |          [01;31m[K^~~~~~~~~~~[m[K
+[0.400s] compilation terminated.
+[0.412s] gmake[2]: *** [CMakeFiles/detect_node.dir/build.make:76: CMakeFiles/detect_node.dir/src/detect_node.cpp.o] Error 1
+[0.413s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/detect_node.dir/all] Error 2
+[0.413s] gmake: *** [Makefile:146: all] Error 2
+[0.417s] Invoked command in '/home/tuibui/pbl_fujikura/build/detect_pkg' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tuibui/pbl_fujikura/build/detect_pkg -- -j16 -l16

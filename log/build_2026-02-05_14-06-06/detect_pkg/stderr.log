@@ -1,0 +1,7 @@
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:5:10:[m[K [01;31m[Kfatal error: [m[Kgst/gst.h: No such file or directory
+    5 | #include [01;31m[K<gst/gst.h>[m[K
+      |          [01;31m[K^~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/detect_node.dir/build.make:76: CMakeFiles/detect_node.dir/src/detect_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/detect_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

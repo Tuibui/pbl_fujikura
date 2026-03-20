@@ -1,0 +1,11 @@
+[0.009s] Invoking command in '/home/tuibui/pbl_fujikura/build/detect_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tuibui/pbl_fujikura/build/detect_pkg -- -j16 -l16
+[0.066s] [ 50%] Built target serial_bridge_node
+[0.074s] [ 75%] [32mBuilding CXX object CMakeFiles/detect_node.dir/src/detect_node.cpp.o[0m
+[0.458s] [01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:11:10:[m[K [01;31m[Kfatal error: [m[Khttplib.h: No such file or directory
+[0.458s]    11 | #include [01;31m[K"httplib.h"[m[K
+[0.459s]       |          [01;31m[K^~~~~~~~~~~[m[K
+[0.459s] compilation terminated.
+[0.472s] gmake[2]: *** [CMakeFiles/detect_node.dir/build.make:76: CMakeFiles/detect_node.dir/src/detect_node.cpp.o] Error 1
+[0.473s] gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/detect_node.dir/all] Error 2
+[0.473s] gmake: *** [Makefile:146: all] Error 2
+[0.476s] Invoked command in '/home/tuibui/pbl_fujikura/build/detect_pkg' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tuibui/pbl_fujikura/build/detect_pkg -- -j16 -l16

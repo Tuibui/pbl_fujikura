@@ -1,0 +1,164 @@
+[ 50%] Built target serial_bridge_node
+[ 75%] [32mBuilding CXX object CMakeFiles/detect_node.dir/src/detect_node.cpp.o[0m
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:1:29:[m[K [01;35m[Kwarning: [m[Kextra tokens at end of #include directive
+    1 | #include <rclcpp/rclcpp.hpp>[01;35m[K#[m[Kinclude <std_msgs/msg/int32.hpp>
+      |                             [01;35m[K^[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:3:30:[m[K [01;35m[Kwarning: [m[Kextra tokens at end of #include directive
+    3 | #include <opencv2/opencv.hpp>[01;35m[K#[m[Kinclude <gst/gst.h>
+      |                              [01;35m[K^[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:5:10:[m[K [01;31m[Kerror: [m[K#include expects "FILENAME" or <FILENAME>
+    5 | #include [01;31m[K#[m[Kinclude
+      |          [01;31m[K^[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:146:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kstd_msgs[m[K’ was not declared in this scope
+  146 | rclcpp::Publisher<[01;31m[Kstd_msgs[m[K::msg::Int32>::SharedPtr count_pub_;
+      |                   [01;31m[K^~~~~~~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:146:39:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  146 | rclcpp::Publisher<std_msgs::msg::Int32[01;31m[K>[m[K::SharedPtr count_pub_;
+      |                                       [01;31m[K^[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:146:42:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+  146 | rclcpp::Publisher<std_msgs::msg::Int32>::[01;31m[KSharedPtr[m[K count_pub_;
+      |                                          [01;31m[K^~~~~~~~~[m[K
+      |                                                   [32m[K;[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:146:52:[m[K [01;31m[Kerror: [m[K‘[01m[Kcount_pub_[m[K’ does not name a type
+  146 | rclcpp::Publisher<std_msgs::msg::Int32>::SharedPtr [01;31m[Kcount_pub_[m[K;
+      |                                                    [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:147:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kstd_msgs[m[K’ was not declared in this scope
+  147 | rclcpp::Publisher<[01;31m[Kstd_msgs[m[K::msg::Int32>::SharedPtr offset_pub_;
+      |                   [01;31m[K^~~~~~~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:147:39:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  147 | rclcpp::Publisher<std_msgs::msg::Int32[01;31m[K>[m[K::SharedPtr offset_pub_;
+      |                                       [01;31m[K^[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:147:42:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+  147 | rclcpp::Publisher<std_msgs::msg::Int32>::[01;31m[KSharedPtr[m[K offset_pub_;
+      |                                          [01;31m[K^~~~~~~~~[m[K
+      |                                                   [32m[K;[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:147:42:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kint DetectNode::SharedPtr[m[K’
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:146:42:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Kint DetectNode::SharedPtr[m[K’
+  146 | rclcpp::Publisher<std_msgs::msg::Int32>::[01;36m[KSharedPtr[m[K count_pub_;
+      |                                          [01;36m[K^~~~~~~~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:147:52:[m[K [01;31m[Kerror: [m[K‘[01m[Koffset_pub_[m[K’ does not name a type
+  147 | rclcpp::Publisher<std_msgs::msg::Int32>::SharedPtr [01;31m[Koffset_pub_[m[K;
+      |                                                    [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:[m[K In constructor ‘[01m[KDetectNode::[01;32m[KDetectNode[m[K()[m[K’:
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:7:82:[m[K [01;31m[Kerror: [m[K‘[01m[Kgst_init[m[K’ was not declared in this scope
+    7 | class DetectNode : public rclcpp::Node{public:DetectNode() : Node("detect_node"){[01;31m[Kgst_init[m[K(nullptr, nullptr);
+      |                                                                                  [01;31m[K^~~~~~~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:10:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kcount_pub_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcount_[m[K’?
+   10 |     [01;31m[Kcount_pub_[m[K  = create_publisher<std_msgs::msg::Int32>("detect/count", 10);
+      |     [01;31m[K^~~~~~~~~~[m[K
+      |     [32m[Kcount_[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:10:36:[m[K [01;31m[Kerror: [m[K‘[01m[Kstd_msgs[m[K’ was not declared in this scope
+   10 |     count_pub_  = create_publisher<[01;31m[Kstd_msgs[m[K::msg::Int32>("detect/count", 10);
+      |                                    [01;31m[K^~~~~~~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:10:19:[m[K [01;31m[Kerror: [m[Kparse error in template argument list
+   10 |     count_pub_  = [01;31m[Kcreate_publisher<std_msgs::msg::Int32>[m[K("detect/count", 10);
+      |                   [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:10:57:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KDetectNode::create_publisher<<expression error> >(const char [13], int)[m[K’
+   10 |     count_pub_  = [01;31m[Kcreate_publisher<std_msgs::msg::Int32>("detect/count", 10)[m[K;
+      |                   [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:172[m[K,
+                 from [01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:1[m[K:
+[01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:197:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class AllocatorT, class PublisherT> std::shared_ptr<PublisherT> rclcpp::Node::[01;32m[Kcreate_publisher[m[K(const std::string&, const rclcpp::QoS&, const rclcpp::PublisherOptionsWithAllocator<AllocatorT>&)[m[K’
+  197 |   [01;36m[Kcreate_publisher[m[K(
+      |   [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:197:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:10:57:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   10 |     count_pub_  = [01;31m[Kcreate_publisher<std_msgs::msg::Int32>("detect/count", 10)[m[K;
+      |                   [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:11:5:[m[K [01;31m[Kerror: [m[K‘[01m[Koffset_pub_[m[K’ was not declared in this scope; did you mean ‘[01m[Koffset_sent_[m[K’?
+   11 |     [01;31m[Koffset_pub_[m[K = create_publisher<std_msgs::msg::Int32>("detect/offset_px", 10);
+      |     [01;31m[K^~~~~~~~~~~[m[K
+      |     [32m[Koffset_sent_[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:11:19:[m[K [01;31m[Kerror: [m[Kparse error in template argument list
+   11 |     offset_pub_ = [01;31m[Kcreate_publisher<std_msgs::msg::Int32>[m[K("detect/offset_px", 10);
+      |                   [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:11:57:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KDetectNode::create_publisher<std_msgs>(const char [17], int)[m[K’
+   11 |     offset_pub_ = [01;31m[Kcreate_publisher<std_msgs::msg::Int32>("detect/offset_px", 10)[m[K;
+      |                   [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:197:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class AllocatorT, class PublisherT> std::shared_ptr<PublisherT> rclcpp::Node::[01;32m[Kcreate_publisher[m[K(const std::string&, const rclcpp::QoS&, const rclcpp::PublisherOptionsWithAllocator<AllocatorT>&)[m[K’
+  197 |   [01;36m[Kcreate_publisher[m[K(
+      |   [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:197:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:[m[K In member function ‘[01m[Kvoid DetectNode::[01;32m[Kprocess_frame[m[K()[m[K’:
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:110:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kstd_msgs[m[K’ has not been declared
+  110 |                 [01;31m[Kstd_msgs[m[K::msg::Int32 msg;
+      |                 [01;31m[K^~~~~~~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:111:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kmsg[m[K’ was not declared in this scope
+  111 |                 [01;31m[Kmsg[m[K.data = count_;
+      |                 [01;31m[K^~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:111:17:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+In file included from [01m[K/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/detail/list_parameters__struct.hpp:156[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/list_parameters.hpp:7[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:21[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K:
+[01m[K/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/msg/detail/list_parameters_result__struct.hpp:30:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Krcl_interfaces::msg[m[K’
+   30 | namespace [01;36m[Kmsg[m[K
+      |           [01;36m[K^~~[m[K
+In file included from [01m[K/opt/ros/jazzy/include/service_msgs/service_msgs/msg/detail/service_event_info__struct.hpp:23[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/detail/list_parameters__struct.hpp:267[m[K:
+[01m[K/opt/ros/jazzy/include/builtin_interfaces/builtin_interfaces/msg/detail/time__struct.hpp:30:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kbuiltin_interfaces::msg[m[K’
+   30 | namespace [01;36m[Kmsg[m[K
+      |           [01;36m[K^~~[m[K
+[01m[K/opt/ros/jazzy/include/service_msgs/service_msgs/msg/detail/service_event_info__struct.hpp:34:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kservice_msgs::msg[m[K’
+   34 | namespace [01;36m[Kmsg[m[K
+      |           [01;36m[K^~~[m[K
+In file included from [01m[K/opt/ros/jazzy/include/statistics_msgs/statistics_msgs/msg/detail/metrics_message__struct.hpp:26[m[K,
+                 from [01m[K/opt/ros/jazzy/include/statistics_msgs/statistics_msgs/msg/metrics_message.hpp:7[m[K,
+                 from [01m[K/opt/ros/jazzy/include/libstatistics_collector/libstatistics_collector/collector/generate_statistics_message.hpp:21[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/topic_statistics/subscription_topic_statistics.hpp:23[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/subscription.hpp:50[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/any_executable.hpp:25[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/executor_options.hpp:22[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/executor.hpp:38[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors.hpp:21[m[K:
+[01m[K/opt/ros/jazzy/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_point__struct.hpp:30:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstatistics_msgs::msg[m[K’
+   30 | namespace [01;36m[Kmsg[m[K
+      |           [01;36m[K^~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:112:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kcount_pub_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcount_[m[K’?
+  112 |                 [01;31m[Kcount_pub_[m[K->publish(msg);
+      |                 [01;31m[K^~~~~~~~~~[m[K
+      |                 [32m[Kcount_[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:123:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kstd_msgs[m[K’ has not been declared
+  123 |                     [01;31m[Kstd_msgs[m[K::msg::Int32 msg;
+      |                     [01;31m[K^~~~~~~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:124:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kmsg[m[K’ was not declared in this scope
+  124 |                     [01;31m[Kmsg[m[K.data = offset;  // send real offset
+      |                     [01;31m[K^~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:124:21:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+[01m[K/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/msg/detail/list_parameters_result__struct.hpp:30:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Krcl_interfaces::msg[m[K’
+   30 | namespace [01;36m[Kmsg[m[K
+      |           [01;36m[K^~~[m[K
+[01m[K/opt/ros/jazzy/include/builtin_interfaces/builtin_interfaces/msg/detail/time__struct.hpp:30:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kbuiltin_interfaces::msg[m[K’
+   30 | namespace [01;36m[Kmsg[m[K
+      |           [01;36m[K^~~[m[K
+[01m[K/opt/ros/jazzy/include/service_msgs/service_msgs/msg/detail/service_event_info__struct.hpp:34:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kservice_msgs::msg[m[K’
+   34 | namespace [01;36m[Kmsg[m[K
+      |           [01;36m[K^~~[m[K
+[01m[K/opt/ros/jazzy/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_point__struct.hpp:30:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstatistics_msgs::msg[m[K’
+   30 | namespace [01;36m[Kmsg[m[K
+      |           [01;36m[K^~~[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:125:21:[m[K [01;31m[Kerror: [m[K‘[01m[Koffset_pub_[m[K’ was not declared in this scope; did you mean ‘[01m[Koffset_sent_[m[K’?
+  125 |                     [01;31m[Koffset_pub_[m[K->publish(msg);
+      |                     [01;31m[K^~~~~~~~~~~[m[K
+      |                     [32m[Koffset_sent_[m[K
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:[m[K In function ‘[01m[Kint[01;32m[K main[m[K(int, char**)[m[K’:
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:160:87:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kmake_shared()[m[K’
+  160 | int main(int argc, char **argv){rclcpp::init(argc, argv);rclcpp::spin([01;31m[Kstd::make_shared()[m[K);rclcpp::shutdown();return 0;}
+      |                                                                       [01;31m[K~~~~~~~~~~~~~~~~^~[m[K
+In file included from [01m[K/usr/include/c++/13/memory:80[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:169[m[K:
+[01m[K/usr/include/c++/13/bits/shared_ptr.h:1005:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp, class ... _Args> std::shared_ptr<typename std::enable_if<(! std::is_array< <template-parameter-1-1> >::value), _Tp>::type> std::[01;32m[Kmake_shared[m[K(_Args&& ...)[m[K’
+ 1005 |     [01;36m[Kmake_shared[m[K(_Args&&... __args)
+      |     [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/shared_ptr.h:1005:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:160:87:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[K_Tp[m[K’
+  160 | int main(int argc, char **argv){rclcpp::init(argc, argv);rclcpp::spin([01;36m[Kstd::make_shared()[m[K);rclcpp::shutdown();return 0;}
+      |                                                                       [01;36m[K~~~~~~~~~~~~~~~~^~[m[K
+gmake[2]: *** [CMakeFiles/detect_node.dir/build.make:76: CMakeFiles/detect_node.dir/src/detect_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/detect_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

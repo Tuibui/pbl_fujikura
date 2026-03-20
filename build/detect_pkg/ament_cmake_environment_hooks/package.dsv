@@ -1,0 +1,4 @@
+source;share/detect_pkg/local_setup.bash
+source;share/detect_pkg/local_setup.dsv
+source;share/detect_pkg/local_setup.sh
+source;share/detect_pkg/local_setup.zsh

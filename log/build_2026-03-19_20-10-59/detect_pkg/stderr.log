@@ -1,0 +1,7 @@
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:[m[K In member function ‘[01m[Kvoid DetectNode::[01;32m[Kprocess_frame[m[K()[m[K’:
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:101:23:[m[K [01;31m[Kerror: [m[K‘[01m[Kvis[m[K’ was not declared in this scope
+  101 |         cv::rectangle([01;31m[Kvis[m[K, box, {0,255,0}, 2);
+      |                       [01;31m[K^~~[m[K
+gmake[2]: *** [CMakeFiles/detect_node.dir/build.make:76: CMakeFiles/detect_node.dir/src/detect_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/detect_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

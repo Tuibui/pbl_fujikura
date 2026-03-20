@@ -1,0 +1,10 @@
+[0.010s] Invoking command in '/home/tuibui/pbl_fujikura/build/detect_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tuibui/pbl_fujikura/build/detect_pkg -- -j16 -l16
+[0.080s] [ 50%] [32mBuilding CXX object CMakeFiles/detect_node.dir/src/detect_node.cpp.o[0m
+[2.664s] [01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:[m[K In member function ‘[01m[Kvoid DetectNode::[01;32m[Kprocess_frame[m[K()[m[K’:
+[2.665s] [01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:174:43:[m[K [01;31m[Kerror: [m[Kunable to find numeric literal operator ‘[01m[Koperator""ae[m[K’
+[2.665s]   174 |                         0.6, {0,255,255}, [01;31m[K2ae[m[K
+[2.665s]       |                                           [01;31m[K^~~[m[K
+[4.016s] gmake[2]: *** [CMakeFiles/detect_node.dir/build.make:76: CMakeFiles/detect_node.dir/src/detect_node.cpp.o] Error 1
+[4.016s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/detect_node.dir/all] Error 2
+[4.017s] gmake: *** [Makefile:146: all] Error 2
+[4.019s] Invoked command in '/home/tuibui/pbl_fujikura/build/detect_pkg' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tuibui/pbl_fujikura/build/detect_pkg -- -j16 -l16

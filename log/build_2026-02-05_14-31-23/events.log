@@ -1,0 +1,210 @@
+[0.000000] (-) TimerEvent: {}
+[0.000128] (detect_pkg) JobQueued: {'identifier': 'detect_pkg', 'dependencies': OrderedDict()}
+[0.000161] (detect_pkg) JobStarted: {'identifier': 'detect_pkg'}
+[0.006763] (detect_pkg) JobProgress: {'identifier': 'detect_pkg', 'progress': 'cmake'}
+[0.007825] (detect_pkg) JobProgress: {'identifier': 'detect_pkg', 'progress': 'build'}
+[0.007873] (detect_pkg) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/tuibui/pbl_fujikura/build/detect_pkg', '--', '-j16', '-l16'], 'cwd': '/home/tuibui/pbl_fujikura/build/detect_pkg', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'tuibui', 'XDG_SESSION_TYPE': 'x11', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/usr/local/cuda-12.8/lib64:', 'HOME': '/home/tuibui', 'OLDPWD': '/home/tuibui', 'DESKTOP_SESSION': 'ubuntu', 'NVM_BIN': '/home/tuibui/.nvm/versions/node/v20.20.0/bin', 'NVM_INC': '/home/tuibui/.nvm/versions/node/v20.20.0/include/node', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2674', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'NVM_DIR': '/home/tuibui/.nvm', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/tuibui/pbl_fujikura/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'tuibui', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'tuibui', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/bin:/home/tuibui/.nvm/versions/node/v20.20.0/bin:/usr/local/cuda-12.8/bin:/home/tuibui/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/tuibui-ASUS-TUF-Gaming-A15-FA506IC-FA506IC:@/tmp/.ICE-unix/2642,unix/tuibui-ASUS-TUF-Gaming-A15-FA506IC-FA506IC:/tmp/.ICE-unix/2642', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/0eb6e19f_7a89_4caf_b51a_78080dafad3d', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.107', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/tuibui/pbl_fujikura/install/detect_pkg:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/tuibui/pbl_fujikura/build/detect_pkg', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'NVM_CD_FLAGS': '', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/tuibui/pbl_fujikura/install/detect_pkg:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.078530] (detect_pkg) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/detect_node.dir/src/detect_node.cpp.o\x1b[0m\n'}
+[0.088233] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kvoid\x1b[01;32m\x1b[K process_frame\x1b[m\x1b[K()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[0.088586] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:3:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcv\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[0.088784] (detect_pkg) StderrLine: {'line': b'    3 |     \x1b[01;31m\x1b[Kcv\x1b[m\x1b[K::Mat frame;\n'}
+[0.089089] (detect_pkg) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.089259] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:4:10:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcap_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[0.089408] (detect_pkg) StderrLine: {'line': b'    4 |     if (!\x1b[01;31m\x1b[Kcap_\x1b[m\x1b[K.read(frame) || frame.empty())\n'}
+[0.089546] (detect_pkg) StderrLine: {'line': b'      |          \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[0.089846] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:4:20:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kframe\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[0.090030] (detect_pkg) StderrLine: {'line': b'    4 |     if (!cap_.read(\x1b[01;31m\x1b[Kframe\x1b[m\x1b[K) || frame.empty())\n'}
+[0.090106] (detect_pkg) StderrLine: {'line': b'      |                    \x1b[01;31m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[0.090191] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:7:13:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kframe\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[0.090270] (detect_pkg) StderrLine: {'line': b'    7 |     int h = \x1b[01;31m\x1b[Kframe\x1b[m\x1b[K.rows;\n'}
+[0.090341] (detect_pkg) StderrLine: {'line': b'      |             \x1b[01;31m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[0.090414] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:15:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcv\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[0.090484] (detect_pkg) StderrLine: {'line': b'   15 |     \x1b[01;31m\x1b[Kcv\x1b[m\x1b[K::Mat hsv, mask;\n'}
+[0.090772] (detect_pkg) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.090849] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:16:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcv\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[0.090920] (detect_pkg) StderrLine: {'line': b'   16 |     \x1b[01;31m\x1b[Kcv\x1b[m\x1b[K::cvtColor(frame, hsv, cv::COLOR_BGR2HSV);\n'}
+[0.090992] (detect_pkg) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.091063] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:16:25:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Khsv\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[0.091135] (detect_pkg) StderrLine: {'line': b'   16 |     cv::cvtColor(frame, \x1b[01;31m\x1b[Khsv\x1b[m\x1b[K, cv::COLOR_BGR2HSV);\n'}
+[0.091227] (detect_pkg) StderrLine: {'line': b'      |                         \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[0.091301] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:16:30:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcv\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[0.091373] (detect_pkg) StderrLine: {'line': b'   16 |     cv::cvtColor(frame, hsv, \x1b[01;31m\x1b[Kcv\x1b[m\x1b[K::COLOR_BGR2HSV);\n'}
+[0.091445] (detect_pkg) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.091517] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:17:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcv\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[0.091587] (detect_pkg) StderrLine: {'line': b'   17 |     \x1b[01;31m\x1b[Kcv\x1b[m\x1b[K::inRange(hsv,\n'}
+[0.091656] (detect_pkg) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.091727] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:18:17:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcv\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[0.091797] (detect_pkg) StderrLine: {'line': b'   18 |                 \x1b[01;31m\x1b[Kcv\x1b[m\x1b[K::Scalar(5, 100, 100),\n'}
+[0.091866] (detect_pkg) StderrLine: {'line': b'      |                 \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.091935] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:19:17:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcv\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[0.092009] (detect_pkg) StderrLine: {'line': b'   19 |                 \x1b[01;31m\x1b[Kcv\x1b[m\x1b[K::Scalar(35, 255, 255),\n'}
+[0.092077] (detect_pkg) StderrLine: {'line': b'      |                 \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.092148] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:20:17:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kmask\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[0.092235] (detect_pkg) StderrLine: {'line': b'   20 |                 \x1b[01;31m\x1b[Kmask\x1b[m\x1b[K);\n'}
+[0.092306] (detect_pkg) StderrLine: {'line': b'      |                 \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[0.092375] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:22:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcv\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[0.092445] (detect_pkg) StderrLine: {'line': b'   22 |     \x1b[01;31m\x1b[Kcv\x1b[m\x1b[K::morphologyEx(mask, mask, cv::MORPH_CLOSE,\n'}
+[0.092522] (detect_pkg) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.092594] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:22:34:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcv\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[0.092689] (detect_pkg) StderrLine: {'line': b'   22 |     cv::morphologyEx(mask, mask, \x1b[01;31m\x1b[Kcv\x1b[m\x1b[K::MORPH_CLOSE,\n'}
+[0.092768] (detect_pkg) StderrLine: {'line': b'      |                                  \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.092848] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:23:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcv\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[0.092917] (detect_pkg) StderrLine: {'line': b'   23 |         \x1b[01;31m\x1b[Kcv\x1b[m\x1b[K::getStructuringElement(cv::MORPH_RECT, {5, 5}));\n'}
+[0.093053] (detect_pkg) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.093124] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:23:35:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcv\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[0.093216] (detect_pkg) StderrLine: {'line': b'   23 |         cv::getStructuringElement(\x1b[01;31m\x1b[Kcv\x1b[m\x1b[K::MORPH_RECT, {5, 5}));\n'}
+[0.093290] (detect_pkg) StderrLine: {'line': b'      |                                   \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.093360] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:26:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcv\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[0.093429] (detect_pkg) StderrLine: {'line': b'   26 |     \x1b[01;31m\x1b[Kcv\x1b[m\x1b[K::Mat mask_res;\n'}
+[0.093499] (detect_pkg) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.093569] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:27:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcv\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[0.093638] (detect_pkg) StderrLine: {'line': b'   27 |     \x1b[01;31m\x1b[Kcv\x1b[m\x1b[K::cvtColor(mask, mask_res, cv::COLOR_GRAY2BGR);\n'}
+[0.093712] (detect_pkg) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.093781] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:27:24:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kmask_res\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[0.093852] (detect_pkg) StderrLine: {'line': b'   27 |     cv::cvtColor(mask, \x1b[01;31m\x1b[Kmask_res\x1b[m\x1b[K, cv::COLOR_GRAY2BGR);\n'}
+[0.093922] (detect_pkg) StderrLine: {'line': b'      |                        \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[0.093993] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:27:34:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcv\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[0.094064] (detect_pkg) StderrLine: {'line': b'   27 |     cv::cvtColor(mask, mask_res, \x1b[01;31m\x1b[Kcv\x1b[m\x1b[K::COLOR_GRAY2BGR);\n'}
+[0.094133] (detect_pkg) StderrLine: {'line': b'      |                                  \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.094215] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:29:10:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kvector\x1b[m\x1b[K\xe2\x80\x99 is not a member of \xe2\x80\x98\x1b[01m\x1b[Kstd\x1b[m\x1b[K\xe2\x80\x99\n'}
+[0.094294] (detect_pkg) StderrLine: {'line': b'   29 |     std::\x1b[01;31m\x1b[Kvector\x1b[m\x1b[K<std::vector<cv::Point>> contours;\n'}
+[0.094363] (detect_pkg) StderrLine: {'line': b'      |          \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[0.094792] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:1:1:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kstd::vector\x1b[m\x1b[K\xe2\x80\x99 is defined in header \xe2\x80\x98\x1b[01m\x1b[K<vector>\x1b[m\x1b[K\xe2\x80\x99; did you forget to \xe2\x80\x98\x1b[01m\x1b[K#include <vector>\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[0.094868] (detect_pkg) StderrLine: {'line': b'  +++ |+\x1b[32m\x1b[K#include <vector>\x1b[m\x1b[K\n'}
+[0.094937] (detect_pkg) StderrLine: {'line': b'    1 | void process_frame()\n'}
+[0.095005] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:29:22:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kvector\x1b[m\x1b[K\xe2\x80\x99 is not a member of \xe2\x80\x98\x1b[01m\x1b[Kstd\x1b[m\x1b[K\xe2\x80\x99\n'}
+[0.095097] (detect_pkg) StderrLine: {'line': b'   29 |     std::vector<std::\x1b[01;31m\x1b[Kvector\x1b[m\x1b[K<cv::Point>> contours;\n'}
+[0.095175] (detect_pkg) StderrLine: {'line': b'      |                      \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[0.095251] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:29:22:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kstd::vector\x1b[m\x1b[K\xe2\x80\x99 is defined in header \xe2\x80\x98\x1b[01m\x1b[K<vector>\x1b[m\x1b[K\xe2\x80\x99; did you forget to \xe2\x80\x98\x1b[01m\x1b[K#include <vector>\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[0.095320] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:29:29:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcv\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[0.095388] (detect_pkg) StderrLine: {'line': b'   29 |     std::vector<std::vector<\x1b[01;31m\x1b[Kcv\x1b[m\x1b[K::Point>> contours;\n'}
+[0.095454] (detect_pkg) StderrLine: {'line': b'      |                             \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.095523] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:29:41:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcontours\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[0.095592] (detect_pkg) StderrLine: {'line': b'   29 |     std::vector<std::vector<cv::Point>> \x1b[01;31m\x1b[Kcontours\x1b[m\x1b[K;\n'}
+[0.095661] (detect_pkg) StderrLine: {'line': b'      |                                         \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[0.095736] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:30:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcv\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[0.095806] (detect_pkg) StderrLine: {'line': b'   30 |     \x1b[01;31m\x1b[Kcv\x1b[m\x1b[K::findContours(mask, contours,\n'}
+[0.095881] (detect_pkg) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.095950] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:31:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcv\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[0.096020] (detect_pkg) StderrLine: {'line': b'   31 |         \x1b[01;31m\x1b[Kcv\x1b[m\x1b[K::RETR_EXTERNAL, cv::CHAIN_APPROX_SIMPLE);\n'}
+[0.096089] (detect_pkg) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.096158] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:31:28:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcv\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[0.096241] (detect_pkg) StderrLine: {'line': b'   31 |         cv::RETR_EXTERNAL, \x1b[01;31m\x1b[Kcv\x1b[m\x1b[K::CHAIN_APPROX_SIMPLE);\n'}
+[0.096311] (detect_pkg) StderrLine: {'line': b'      |                            \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.096386] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:34:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcv\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[0.096531] (detect_pkg) StderrLine: {'line': b'   34 |     \x1b[01;31m\x1b[Kcv\x1b[m\x1b[K::RotatedRect target_rect;\n'}
+[0.096599] (detect_pkg) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.096673] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:38:13:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcv\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[0.096743] (detect_pkg) StderrLine: {'line': b'   38 |         if (\x1b[01;31m\x1b[Kcv\x1b[m\x1b[K::contourArea(cnt) > 800) {\n'}
+[0.096812] (detect_pkg) StderrLine: {'line': b'      |             \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.096880] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:39:25:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcv\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[0.096949] (detect_pkg) StderrLine: {'line': b'   39 |             auto rect = \x1b[01;31m\x1b[Kcv\x1b[m\x1b[K::minAreaRect(cnt);\n'}
+[0.097018] (detect_pkg) StderrLine: {'line': b'      |                         \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.097088] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:43:36:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kabs\x1b[m\x1b[K\xe2\x80\x99 is not a member of \xe2\x80\x98\x1b[01m\x1b[Kstd\x1b[m\x1b[K\xe2\x80\x99\n'}
+[0.097159] (detect_pkg) StderrLine: {'line': b'   43 |                 double dist = std::\x1b[01;31m\x1b[Kabs\x1b[m\x1b[K(ix - cx_screen);\n'}
+[0.097248] (detect_pkg) StderrLine: {'line': b'      |                                    \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[0.097317] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:46:21:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Ktarget_rect\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[0.097389] (detect_pkg) StderrLine: {'line': b'   46 |                     \x1b[01;31m\x1b[Ktarget_rect\x1b[m\x1b[K = rect;\n'}
+[0.097458] (detect_pkg) StderrLine: {'line': b'      |                     \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[0.097526] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:54:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcv\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[0.097596] (detect_pkg) StderrLine: {'line': b'   54 |     \x1b[01;31m\x1b[Kcv\x1b[m\x1b[K::line(mask_res, {cx_screen, 0}, {cx_screen, h}, {255,255,0}, 2);\n'}
+[0.097670] (detect_pkg) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.097740] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:55:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcv\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[0.097810] (detect_pkg) StderrLine: {'line': b'   55 |     \x1b[01;31m\x1b[Kcv\x1b[m\x1b[K::line(mask_res,\n'}
+[0.097879] (detect_pkg) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.097957] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:62:35:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Ktarget_rect\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[0.098031] (detect_pkg) StderrLine: {'line': b'   62 |         int ix = static_cast<int>(\x1b[01;31m\x1b[Ktarget_rect\x1b[m\x1b[K.center.x);\n'}
+[0.098101] (detect_pkg) StderrLine: {'line': b'      |                                   \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[0.098192] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:65:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcv\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[0.098263] (detect_pkg) StderrLine: {'line': b'   65 |         \x1b[01;31m\x1b[Kcv\x1b[m\x1b[K::Point2f pts[4];\n'}
+[0.098333] (detect_pkg) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.098403] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:66:28:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kpts\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[0.098475] (detect_pkg) StderrLine: {'line': b'   66 |         target_rect.points(\x1b[01;31m\x1b[Kpts\x1b[m\x1b[K);\n'}
+[0.098545] (detect_pkg) StderrLine: {'line': b'      |                            \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[0.098615] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:68:13:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcv\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[0.098684] (detect_pkg) StderrLine: {'line': b'   68 |             \x1b[01;31m\x1b[Kcv\x1b[m\x1b[K::line(mask_res, pts[i], pts[(i+1)%4], {0,255,0}, 2);\n'}
+[0.098760] (detect_pkg) StderrLine: {'line': b'      |             \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.098831] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:70:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcv\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[0.098901] (detect_pkg) StderrLine: {'line': b'   70 |         \x1b[01;31m\x1b[Kcv\x1b[m\x1b[K::circle(mask_res, {ix, iy}, 6, {0,0,255}, -1);\n'}
+[0.098974] (detect_pkg) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.099047] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:73:13:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kis_object_on_right_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[0.099118] (detect_pkg) StderrLine: {'line': b'   73 |             \x1b[01;31m\x1b[Kis_object_on_right_\x1b[m\x1b[K = true;\n'}
+[0.099205] (detect_pkg) StderrLine: {'line': b'      |             \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[0.099278] (-) TimerEvent: {}
+[0.099364] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:76:13:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcount_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[0.099443] (detect_pkg) StderrLine: {'line': b'   76 |         if (\x1b[01;31m\x1b[Kcount_\x1b[m\x1b[K < 4) {\n'}
+[0.099515] (detect_pkg) StderrLine: {'line': b'      |             \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[0.099588] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:77:17:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kis_object_on_right_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[0.099664] (detect_pkg) StderrLine: {'line': b'   77 |             if (\x1b[01;31m\x1b[Kis_object_on_right_\x1b[m\x1b[K) {\n'}
+[0.099735] (detect_pkg) StderrLine: {'line': b'      |                 \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[0.099807] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:79:21:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcv\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[0.099949] (detect_pkg) StderrLine: {'line': b'   79 |                     \x1b[01;31m\x1b[Kcv\x1b[m\x1b[K::putText(mask_res, "READY",\n'}
+[0.100025] (detect_pkg) StderrLine: {'line': b'      |                     \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.100102] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:81:25:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcv\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[0.100188] (detect_pkg) StderrLine: {'line': b'   81 |                         \x1b[01;31m\x1b[Kcv\x1b[m\x1b[K::FONT_HERSHEY_SIMPLEX,\n'}
+[0.100270] (detect_pkg) StderrLine: {'line': b'      |                         \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.100341] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:88:21:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kstd_msgs\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[0.100413] (detect_pkg) StderrLine: {'line': b'   88 |                     \x1b[01;31m\x1b[Kstd_msgs\x1b[m\x1b[K::msg::Int32 msg;\n'}
+[0.100486] (detect_pkg) StderrLine: {'line': b'      |                     \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[0.100558] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:89:21:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kmsg\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[0.100631] (detect_pkg) StderrLine: {'line': b'   89 |                     \x1b[01;31m\x1b[Kmsg\x1b[m\x1b[K.data = count_;\n'}
+[0.100704] (detect_pkg) StderrLine: {'line': b'      |                     \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[0.100777] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:90:21:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcount_pub_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[0.100850] (detect_pkg) StderrLine: {'line': b'   90 |                     \x1b[01;31m\x1b[Kcount_pub_\x1b[m\x1b[K->publish(msg);\n'}
+[0.100921] (detect_pkg) StderrLine: {'line': b'      |                     \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[0.100996] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:96:17:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kis_object_on_right_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[0.101069] (detect_pkg) StderrLine: {'line': b'   96 |             if (\x1b[01;31m\x1b[Kis_object_on_right_\x1b[m\x1b[K) {\n'}
+[0.101141] (detect_pkg) StderrLine: {'line': b'      |                 \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[0.101462] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:99:17:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kstd_msgs\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[0.101535] (detect_pkg) StderrLine: {'line': b'   99 |                 \x1b[01;31m\x1b[Kstd_msgs\x1b[m\x1b[K::msg::Int32 msg;\n'}
+[0.101601] (detect_pkg) StderrLine: {'line': b'      |                 \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[0.101667] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:100:17:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kmsg\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[0.101735] (detect_pkg) StderrLine: {'line': b'  100 |                 \x1b[01;31m\x1b[Kmsg\x1b[m\x1b[K.data = offset_px;\n'}
+[0.101802] (detect_pkg) StderrLine: {'line': b'      |                 \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[0.101868] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:101:17:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Koffset_pub_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Koffset_px\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[0.101938] (detect_pkg) StderrLine: {'line': b'  101 |                 \x1b[01;31m\x1b[Koffset_pub_\x1b[m\x1b[K->publish(msg);\n'}
+[0.102017] (detect_pkg) StderrLine: {'line': b'      |                 \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[0.102087] (detect_pkg) StderrLine: {'line': b'      |                 \x1b[32m\x1b[Koffset_px\x1b[m\x1b[K\n'}
+[0.102242] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:103:17:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcv\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[0.102317] (detect_pkg) StderrLine: {'line': b'  103 |                 \x1b[01;31m\x1b[Kcv\x1b[m\x1b[K::line(mask_res,\n'}
+[0.102388] (detect_pkg) StderrLine: {'line': b'      |                 \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.102460] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:107:17:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcv\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[0.102533] (detect_pkg) StderrLine: {'line': b'  107 |                 \x1b[01;31m\x1b[Kcv\x1b[m\x1b[K::putText(mask_res,\n'}
+[0.102601] (detect_pkg) StderrLine: {'line': b'      |                 \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.102670] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:108:39:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kto_string\x1b[m\x1b[K\xe2\x80\x99 is not a member of \xe2\x80\x98\x1b[01m\x1b[Kstd\x1b[m\x1b[K\xe2\x80\x99\n'}
+[0.102741] (detect_pkg) StderrLine: {'line': b'  108 |                     "Offset: " + std::\x1b[01;31m\x1b[Kto_string\x1b[m\x1b[K(offset_px) + " px",\n'}
+[0.102811] (detect_pkg) StderrLine: {'line': b'      |                                       \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[0.102885] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:1:1:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kstd::to_string\x1b[m\x1b[K\xe2\x80\x99 is defined in header \xe2\x80\x98\x1b[01m\x1b[K<string>\x1b[m\x1b[K\xe2\x80\x99; did you forget to \xe2\x80\x98\x1b[01m\x1b[K#include <string>\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[0.102957] (detect_pkg) StderrLine: {'line': b'  +++ |+\x1b[32m\x1b[K#include <string>\x1b[m\x1b[K\n'}
+[0.103028] (detect_pkg) StderrLine: {'line': b'    1 | void process_frame()\n'}
+[0.103100] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:110:21:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcv\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[0.103182] (detect_pkg) StderrLine: {'line': b'  110 |                     \x1b[01;31m\x1b[Kcv\x1b[m\x1b[K::FONT_HERSHEY_SIMPLEX,\n'}
+[0.103282] (detect_pkg) StderrLine: {'line': b'      |                     \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.103355] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:116:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kis_object_on_right_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[0.103616] (detect_pkg) StderrLine: {'line': b'  116 |         \x1b[01;31m\x1b[Kis_object_on_right_\x1b[m\x1b[K = false;\n'}
+[0.103696] (detect_pkg) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[0.103765] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:120:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcv\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[0.103835] (detect_pkg) StderrLine: {'line': b'  120 |     \x1b[01;31m\x1b[Kcv\x1b[m\x1b[K::putText(mask_res,\n'}
+[0.103905] (detect_pkg) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.103973] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:121:26:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kto_string\x1b[m\x1b[K\xe2\x80\x99 is not a member of \xe2\x80\x98\x1b[01m\x1b[Kstd\x1b[m\x1b[K\xe2\x80\x99\n'}
+[0.104052] (detect_pkg) StderrLine: {'line': b'  121 |         "COUNT: " + std::\x1b[01;31m\x1b[Kto_string\x1b[m\x1b[K(count_),\n'}
+[0.104123] (detect_pkg) StderrLine: {'line': b'      |                          \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[0.104321] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:121:26:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kstd::to_string\x1b[m\x1b[K\xe2\x80\x99 is defined in header \xe2\x80\x98\x1b[01m\x1b[K<string>\x1b[m\x1b[K\xe2\x80\x99; did you forget to \xe2\x80\x98\x1b[01m\x1b[K#include <string>\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[0.104402] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:121:36:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcount_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[0.104472] (detect_pkg) StderrLine: {'line': b'  121 |         "COUNT: " + std::to_string(\x1b[01;31m\x1b[Kcount_\x1b[m\x1b[K),\n'}
+[0.104540] (detect_pkg) StderrLine: {'line': b'      |                                    \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[0.104607] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:123:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcv\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[0.104675] (detect_pkg) StderrLine: {'line': b'  123 |         \x1b[01;31m\x1b[Kcv\x1b[m\x1b[K::FONT_HERSHEY_SIMPLEX,\n'}
+[0.104743] (detect_pkg) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.104811] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:126:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcv\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[0.104880] (detect_pkg) StderrLine: {'line': b'  126 |     \x1b[01;31m\x1b[Kcv\x1b[m\x1b[K::imshow("detect_node (MASK)", mask_res);\n'}
+[0.104947] (detect_pkg) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.105015] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:127:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcv\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[0.105084] (detect_pkg) StderrLine: {'line': b'  127 |     \x1b[01;31m\x1b[Kcv\x1b[m\x1b[K::waitKey(1);\n'}
+[0.105152] (detect_pkg) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[0.105796] (detect_pkg) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/detect_node.dir/build.make:76: CMakeFiles/detect_node.dir/src/detect_node.cpp.o] Error 1\n'}
+[0.105951] (detect_pkg) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/detect_node.dir/all] Error 2\n'}
+[0.106044] (detect_pkg) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[0.106131] (detect_pkg) CommandEnded: {'returncode': 2}
+[0.114631] (detect_pkg) JobEnded: {'identifier': 'detect_pkg', 'rc': 2}
+[0.125339] (-) EventReactorShutdown: {}

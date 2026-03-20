@@ -1,0 +1,2 @@
+source;share/detect_pkg/environment/ament_prefix_path.sh
+source;share/detect_pkg/environment/path.sh

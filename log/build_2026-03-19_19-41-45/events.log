@@ -1,0 +1,236 @@
+[0.000000] (-) TimerEvent: {}
+[0.001112] (detect_pkg) JobQueued: {'identifier': 'detect_pkg', 'dependencies': OrderedDict()}
+[0.001249] (detect_pkg) JobStarted: {'identifier': 'detect_pkg'}
+[0.015516] (detect_pkg) JobProgress: {'identifier': 'detect_pkg', 'progress': 'cmake'}
+[0.016569] (detect_pkg) JobProgress: {'identifier': 'detect_pkg', 'progress': 'build'}
+[0.017717] (detect_pkg) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/tuibui/pbl_fujikura/build/detect_pkg', '--', '-j16', '-l16'], 'cwd': '/home/tuibui/pbl_fujikura/build/detect_pkg', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'tuibui', 'XDG_SESSION_TYPE': 'x11', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/usr/local/cuda-12.8/lib64:', 'HOME': '/home/tuibui', 'OLDPWD': '/home/tuibui', 'DESKTOP_SESSION': 'ubuntu', 'NVM_BIN': '/home/tuibui/.nvm/versions/node/v20.20.0/bin', 'NVM_INC': '/home/tuibui/.nvm/versions/node/v20.20.0/include/node', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2796', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'NVM_DIR': '/home/tuibui/.nvm', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'COLCON_PREFIX_PATH': '/home/tuibui/pbl_fujikura/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'tuibui', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'tuibui', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'GTK2_MODULES': 'overlay-scrollbar', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/bin:/home/tuibui/.nvm/versions/node/v20.20.0/bin:/usr/local/cuda-12.8/bin:/home/tuibui/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/tuibui-ASUS-TUF-Gaming-A15-FA506IC-FA506IC:@/tmp/.ICE-unix/2758,unix/tuibui-ASUS-TUF-Gaming-A15-FA506IC-FA506IC:/tmp/.ICE-unix/2758', 'GTK3_MODULES': 'xapp-gtk3-module', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/fe58f78a_2d76_45eb_bb2c_b2da21e3a673', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.106', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy:/home/tuibui/pbl_fujikura/install/detect_pkg', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/tuibui/pbl_fujikura/build/detect_pkg', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'NVM_CD_FLAGS': '', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/home/tuibui/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/tuibui/pbl_fujikura/install/detect_pkg:/opt/ros/jazzy'}), 'shell': False}
+[0.099337] (-) TimerEvent: {}
+[0.134438] (detect_pkg) StdoutLine: {'line': b'[ 50%] Built target serial_bridge_node\n'}
+[0.151598] (detect_pkg) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/detect_node.dir/src/detect_node.cpp.o\x1b[0m\n'}
+[0.169091] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:1:29:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kextra tokens at end of #include directive\n'}
+[0.169523] (detect_pkg) StderrLine: {'line': b'    1 | #include <rclcpp/rclcpp.hpp>\x1b[01;35m\x1b[K#\x1b[m\x1b[Kinclude <std_msgs/msg/int32.hpp>\n'}
+[0.169756] (detect_pkg) StderrLine: {'line': b'      |                             \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[0.199514] (-) TimerEvent: {}
+[0.300040] (-) TimerEvent: {}
+[0.400512] (-) TimerEvent: {}
+[0.501028] (-) TimerEvent: {}
+[0.601517] (-) TimerEvent: {}
+[0.642437] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:3:30:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kextra tokens at end of #include directive\n'}
+[0.642853] (detect_pkg) StderrLine: {'line': b'    3 | #include <opencv2/opencv.hpp>\x1b[01;35m\x1b[K#\x1b[m\x1b[Kinclude <gst/gst.h>\n'}
+[0.643045] (detect_pkg) StderrLine: {'line': b'      |                              \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[0.701766] (-) TimerEvent: {}
+[0.802303] (-) TimerEvent: {}
+[0.817942] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:5:10:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K#include expects "FILENAME" or <FILENAME>\n'}
+[0.818380] (detect_pkg) StderrLine: {'line': b'    5 | #include \x1b[01;31m\x1b[K#\x1b[m\x1b[Kinclude\n'}
+[0.818560] (detect_pkg) StderrLine: {'line': b'      |          \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[0.902511] (-) TimerEvent: {}
+[1.003175] (-) TimerEvent: {}
+[1.103730] (-) TimerEvent: {}
+[1.204260] (-) TimerEvent: {}
+[1.304793] (-) TimerEvent: {}
+[1.405295] (-) TimerEvent: {}
+[1.505783] (-) TimerEvent: {}
+[1.606210] (-) TimerEvent: {}
+[1.706620] (-) TimerEvent: {}
+[1.807062] (-) TimerEvent: {}
+[1.907487] (-) TimerEvent: {}
+[2.007932] (-) TimerEvent: {}
+[2.108353] (-) TimerEvent: {}
+[2.208765] (-) TimerEvent: {}
+[2.309176] (-) TimerEvent: {}
+[2.409601] (-) TimerEvent: {}
+[2.510064] (-) TimerEvent: {}
+[2.610474] (-) TimerEvent: {}
+[2.710927] (-) TimerEvent: {}
+[2.811351] (-) TimerEvent: {}
+[2.911764] (-) TimerEvent: {}
+[3.012186] (-) TimerEvent: {}
+[3.112584] (-) TimerEvent: {}
+[3.213022] (-) TimerEvent: {}
+[3.313481] (-) TimerEvent: {}
+[3.413963] (-) TimerEvent: {}
+[3.514424] (-) TimerEvent: {}
+[3.615036] (-) TimerEvent: {}
+[3.715509] (-) TimerEvent: {}
+[3.816008] (-) TimerEvent: {}
+[3.916466] (-) TimerEvent: {}
+[4.016961] (-) TimerEvent: {}
+[4.117414] (-) TimerEvent: {}
+[4.217911] (-) TimerEvent: {}
+[4.318376] (-) TimerEvent: {}
+[4.418836] (-) TimerEvent: {}
+[4.476550] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:146:19:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kstd_msgs\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.476952] (detect_pkg) StderrLine: {'line': b'  146 | rclcpp::Publisher<\x1b[01;31m\x1b[Kstd_msgs\x1b[m\x1b[K::msg::Int32>::SharedPtr count_pub_;\n'}
+[4.477172] (detect_pkg) StderrLine: {'line': b'      |                   \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[4.477374] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:146:39:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[4.477575] (detect_pkg) StderrLine: {'line': b'  146 | rclcpp::Publisher<std_msgs::msg::Int32\x1b[01;31m\x1b[K>\x1b[m\x1b[K::SharedPtr count_pub_;\n'}
+[4.477804] (detect_pkg) StderrLine: {'line': b'      |                                       \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[4.478010] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:146:42:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 at end of member declaration\n'}
+[4.478209] (detect_pkg) StderrLine: {'line': b'  146 | rclcpp::Publisher<std_msgs::msg::Int32>::\x1b[01;31m\x1b[KSharedPtr\x1b[m\x1b[K count_pub_;\n'}
+[4.478404] (detect_pkg) StderrLine: {'line': b'      |                                          \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[4.478610] (detect_pkg) StderrLine: {'line': b'      |                                                   \x1b[32m\x1b[K;\x1b[m\x1b[K\n'}
+[4.480532] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:146:52:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcount_pub_\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[4.480787] (detect_pkg) StderrLine: {'line': b'  146 | rclcpp::Publisher<std_msgs::msg::Int32>::SharedPtr \x1b[01;31m\x1b[Kcount_pub_\x1b[m\x1b[K;\n'}
+[4.480926] (detect_pkg) StderrLine: {'line': b'      |                                                    \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.492500] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:147:19:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kstd_msgs\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.492899] (detect_pkg) StderrLine: {'line': b'  147 | rclcpp::Publisher<\x1b[01;31m\x1b[Kstd_msgs\x1b[m\x1b[K::msg::Int32>::SharedPtr offset_pub_;\n'}
+[4.493125] (detect_pkg) StderrLine: {'line': b'      |                   \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[4.493326] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:147:39:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[4.493529] (detect_pkg) StderrLine: {'line': b'  147 | rclcpp::Publisher<std_msgs::msg::Int32\x1b[01;31m\x1b[K>\x1b[m\x1b[K::SharedPtr offset_pub_;\n'}
+[4.493753] (detect_pkg) StderrLine: {'line': b'      |                                       \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[4.493955] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:147:42:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 at end of member declaration\n'}
+[4.494078] (detect_pkg) StderrLine: {'line': b'  147 | rclcpp::Publisher<std_msgs::msg::Int32>::\x1b[01;31m\x1b[KSharedPtr\x1b[m\x1b[K offset_pub_;\n'}
+[4.494220] (detect_pkg) StderrLine: {'line': b'      |                                          \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[4.494340] (detect_pkg) StderrLine: {'line': b'      |                                                   \x1b[32m\x1b[K;\x1b[m\x1b[K\n'}
+[4.494459] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:147:42:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kredeclaration of \xe2\x80\x98\x1b[01m\x1b[Kint DetectNode::SharedPtr\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.494581] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:146:42:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kprevious declaration \xe2\x80\x98\x1b[01m\x1b[Kint DetectNode::SharedPtr\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.494732] (detect_pkg) StderrLine: {'line': b'  146 | rclcpp::Publisher<std_msgs::msg::Int32>::\x1b[01;36m\x1b[KSharedPtr\x1b[m\x1b[K count_pub_;\n'}
+[4.494866] (detect_pkg) StderrLine: {'line': b'      |                                          \x1b[01;36m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[4.496644] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:147:52:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Koffset_pub_\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[4.496899] (detect_pkg) StderrLine: {'line': b'  147 | rclcpp::Publisher<std_msgs::msg::Int32>::SharedPtr \x1b[01;31m\x1b[Koffset_pub_\x1b[m\x1b[K;\n'}
+[4.497033] (detect_pkg) StderrLine: {'line': b'      |                                                    \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.508761] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KDetectNode::\x1b[01;32m\x1b[KDetectNode\x1b[m\x1b[K()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.509155] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:7:82:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kgst_init\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.509378] (detect_pkg) StderrLine: {'line': b'    7 | class DetectNode : public rclcpp::Node{public:DetectNode() : Node("detect_node"){\x1b[01;31m\x1b[Kgst_init\x1b[m\x1b[K(nullptr, nullptr);\n'}
+[4.509579] (detect_pkg) StderrLine: {'line': b'      |                                                                                  \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[4.519014] (-) TimerEvent: {}
+[4.520887] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:10:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcount_pub_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kcount_\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[4.521254] (detect_pkg) StderrLine: {'line': b'   10 |     \x1b[01;31m\x1b[Kcount_pub_\x1b[m\x1b[K  = create_publisher<std_msgs::msg::Int32>("detect/count", 10);\n'}
+[4.521531] (detect_pkg) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.521783] (detect_pkg) StderrLine: {'line': b'      |     \x1b[32m\x1b[Kcount_\x1b[m\x1b[K\n'}
+[4.533013] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:10:36:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kstd_msgs\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.533373] (detect_pkg) StderrLine: {'line': b'   10 |     count_pub_  = create_publisher<\x1b[01;31m\x1b[Kstd_msgs\x1b[m\x1b[K::msg::Int32>("detect/count", 10);\n'}
+[4.533589] (detect_pkg) StderrLine: {'line': b'      |                                    \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[4.533831] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:10:19:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kparse error in template argument list\n'}
+[4.534066] (detect_pkg) StderrLine: {'line': b'   10 |     count_pub_  = \x1b[01;31m\x1b[Kcreate_publisher<std_msgs::msg::Int32>\x1b[m\x1b[K("detect/count", 10);\n'}
+[4.534265] (detect_pkg) StderrLine: {'line': b'      |                   \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.534463] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:10:57:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno matching function for call to \xe2\x80\x98\x1b[01m\x1b[KDetectNode::create_publisher<<expression error> >(const char [13], int)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.534661] (detect_pkg) StderrLine: {'line': b'   10 |     count_pub_  = \x1b[01;31m\x1b[Kcreate_publisher<std_msgs::msg::Int32>("detect/count", 10)\x1b[m\x1b[K;\n'}
+[4.534901] (detect_pkg) StderrLine: {'line': b'      |                   \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.535097] (detect_pkg) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28\x1b[m\x1b[K,\n'}
+[4.535292] (detect_pkg) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors.hpp:22\x1b[m\x1b[K,\n'}
+[4.535487] (detect_pkg) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:172\x1b[m\x1b[K,\n'}
+[4.535698] (detect_pkg) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:1\x1b[m\x1b[K:\n'}
+[4.535917] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:197:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class MessageT, class AllocatorT, class PublisherT> std::shared_ptr<PublisherT> rclcpp::Node::\x1b[01;32m\x1b[Kcreate_publisher\x1b[m\x1b[K(const std::string&, const rclcpp::QoS&, const rclcpp::PublisherOptionsWithAllocator<AllocatorT>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.536080] (detect_pkg) StderrLine: {'line': b'  197 |   \x1b[01;36m\x1b[Kcreate_publisher\x1b[m\x1b[K(\n'}
+[4.536200] (detect_pkg) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.536320] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:197:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[4.536441] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:10:57:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[4.536561] (detect_pkg) StderrLine: {'line': b'   10 |     count_pub_  = \x1b[01;31m\x1b[Kcreate_publisher<std_msgs::msg::Int32>("detect/count", 10)\x1b[m\x1b[K;\n'}
+[4.536707] (detect_pkg) StderrLine: {'line': b'      |                   \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.546204] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:11:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Koffset_pub_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Koffset_sent_\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[4.546462] (detect_pkg) StderrLine: {'line': b'   11 |     \x1b[01;31m\x1b[Koffset_pub_\x1b[m\x1b[K = create_publisher<std_msgs::msg::Int32>("detect/offset_px", 10);\n'}
+[4.546595] (detect_pkg) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.546745] (detect_pkg) StderrLine: {'line': b'      |     \x1b[32m\x1b[Koffset_sent_\x1b[m\x1b[K\n'}
+[4.546876] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:11:19:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kparse error in template argument list\n'}
+[4.547016] (detect_pkg) StderrLine: {'line': b'   11 |     offset_pub_ = \x1b[01;31m\x1b[Kcreate_publisher<std_msgs::msg::Int32>\x1b[m\x1b[K("detect/offset_px", 10);\n'}
+[4.547207] (detect_pkg) StderrLine: {'line': b'      |                   \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.547416] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:11:57:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno matching function for call to \xe2\x80\x98\x1b[01m\x1b[KDetectNode::create_publisher<std_msgs>(const char [17], int)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.547625] (detect_pkg) StderrLine: {'line': b'   11 |     offset_pub_ = \x1b[01;31m\x1b[Kcreate_publisher<std_msgs::msg::Int32>("detect/offset_px", 10)\x1b[m\x1b[K;\n'}
+[4.547858] (detect_pkg) StderrLine: {'line': b'      |                   \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.548053] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:197:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class MessageT, class AllocatorT, class PublisherT> std::shared_ptr<PublisherT> rclcpp::Node::\x1b[01;32m\x1b[Kcreate_publisher\x1b[m\x1b[K(const std::string&, const rclcpp::QoS&, const rclcpp::PublisherOptionsWithAllocator<AllocatorT>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.548178] (detect_pkg) StderrLine: {'line': b'  197 |   \x1b[01;36m\x1b[Kcreate_publisher\x1b[m\x1b[K(\n'}
+[4.548299] (detect_pkg) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.548419] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:197:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[4.562578] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid DetectNode::\x1b[01;32m\x1b[Kprocess_frame\x1b[m\x1b[K()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.562975] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:110:17:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kstd_msgs\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[4.563201] (detect_pkg) StderrLine: {'line': b'  110 |                 \x1b[01;31m\x1b[Kstd_msgs\x1b[m\x1b[K::msg::Int32 msg;\n'}
+[4.563401] (detect_pkg) StderrLine: {'line': b'      |                 \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[4.564084] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:111:17:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kmsg\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.564369] (detect_pkg) StderrLine: {'line': b'  111 |                 \x1b[01;31m\x1b[Kmsg\x1b[m\x1b[K.data = count_;\n'}
+[4.564586] (detect_pkg) StderrLine: {'line': b'      |                 \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[4.564978] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:111:17:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Ksuggested alternatives:\n'}
+[4.565148] (detect_pkg) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/detail/list_parameters__struct.hpp:156\x1b[m\x1b[K,\n'}
+[4.565270] (detect_pkg) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/list_parameters.hpp:7\x1b[m\x1b[K,\n'}
+[4.565391] (detect_pkg) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:21\x1b[m\x1b[K,\n'}
+[4.565510] (detect_pkg) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171\x1b[m\x1b[K:\n'}
+[4.565655] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/msg/detail/list_parameters_result__struct.hpp:30:11:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Krcl_interfaces::msg\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.565807] (detect_pkg) StderrLine: {'line': b'   30 | namespace \x1b[01;36m\x1b[Kmsg\x1b[m\x1b[K\n'}
+[4.565930] (detect_pkg) StderrLine: {'line': b'      |           \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[4.566049] (detect_pkg) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/jazzy/include/service_msgs/service_msgs/msg/detail/service_event_info__struct.hpp:23\x1b[m\x1b[K,\n'}
+[4.566169] (detect_pkg) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/detail/list_parameters__struct.hpp:267\x1b[m\x1b[K:\n'}
+[4.566288] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/jazzy/include/builtin_interfaces/builtin_interfaces/msg/detail/time__struct.hpp:30:11:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kbuiltin_interfaces::msg\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.566419] (detect_pkg) StderrLine: {'line': b'   30 | namespace \x1b[01;36m\x1b[Kmsg\x1b[m\x1b[K\n'}
+[4.566539] (detect_pkg) StderrLine: {'line': b'      |           \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[4.566659] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/jazzy/include/service_msgs/service_msgs/msg/detail/service_event_info__struct.hpp:34:11:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kservice_msgs::msg\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.566809] (detect_pkg) StderrLine: {'line': b'   34 | namespace \x1b[01;36m\x1b[Kmsg\x1b[m\x1b[K\n'}
+[4.566932] (detect_pkg) StderrLine: {'line': b'      |           \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[4.567051] (detect_pkg) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/jazzy/include/statistics_msgs/statistics_msgs/msg/detail/metrics_message__struct.hpp:26\x1b[m\x1b[K,\n'}
+[4.567171] (detect_pkg) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/statistics_msgs/statistics_msgs/msg/metrics_message.hpp:7\x1b[m\x1b[K,\n'}
+[4.567291] (detect_pkg) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/libstatistics_collector/libstatistics_collector/collector/generate_statistics_message.hpp:21\x1b[m\x1b[K,\n'}
+[4.567411] (detect_pkg) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/topic_statistics/subscription_topic_statistics.hpp:23\x1b[m\x1b[K,\n'}
+[4.567530] (detect_pkg) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/subscription.hpp:50\x1b[m\x1b[K,\n'}
+[4.567649] (detect_pkg) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/any_executable.hpp:25\x1b[m\x1b[K,\n'}
+[4.567795] (detect_pkg) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[4.567927] (detect_pkg) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[4.568054] (detect_pkg) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/executor_options.hpp:22\x1b[m\x1b[K,\n'}
+[4.568174] (detect_pkg) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/executor.hpp:38\x1b[m\x1b[K,\n'}
+[4.568293] (detect_pkg) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[4.568412] (detect_pkg) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K:\n'}
+[4.568531] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/jazzy/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_point__struct.hpp:30:11:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstatistics_msgs::msg\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.568661] (detect_pkg) StderrLine: {'line': b'   30 | namespace \x1b[01;36m\x1b[Kmsg\x1b[m\x1b[K\n'}
+[4.568803] (detect_pkg) StderrLine: {'line': b'      |           \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[4.576505] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:112:17:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcount_pub_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kcount_\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[4.576901] (detect_pkg) StderrLine: {'line': b'  112 |                 \x1b[01;31m\x1b[Kcount_pub_\x1b[m\x1b[K->publish(msg);\n'}
+[4.577130] (detect_pkg) StderrLine: {'line': b'      |                 \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.577344] (detect_pkg) StderrLine: {'line': b'      |                 \x1b[32m\x1b[Kcount_\x1b[m\x1b[K\n'}
+[4.577740] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:123:21:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kstd_msgs\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[4.577986] (detect_pkg) StderrLine: {'line': b'  123 |                     \x1b[01;31m\x1b[Kstd_msgs\x1b[m\x1b[K::msg::Int32 msg;\n'}
+[4.578148] (detect_pkg) StderrLine: {'line': b'      |                     \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[4.578455] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:124:21:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kmsg\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.578634] (detect_pkg) StderrLine: {'line': b'  124 |                     \x1b[01;31m\x1b[Kmsg\x1b[m\x1b[K.data = offset;  // send real offset\n'}
+[4.578794] (detect_pkg) StderrLine: {'line': b'      |                     \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[4.578921] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:124:21:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Ksuggested alternatives:\n'}
+[4.579043] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/msg/detail/list_parameters_result__struct.hpp:30:11:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Krcl_interfaces::msg\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.579165] (detect_pkg) StderrLine: {'line': b'   30 | namespace \x1b[01;36m\x1b[Kmsg\x1b[m\x1b[K\n'}
+[4.579284] (detect_pkg) StderrLine: {'line': b'      |           \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[4.579403] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/jazzy/include/builtin_interfaces/builtin_interfaces/msg/detail/time__struct.hpp:30:11:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kbuiltin_interfaces::msg\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.579524] (detect_pkg) StderrLine: {'line': b'   30 | namespace \x1b[01;36m\x1b[Kmsg\x1b[m\x1b[K\n'}
+[4.579642] (detect_pkg) StderrLine: {'line': b'      |           \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[4.579792] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/jazzy/include/service_msgs/service_msgs/msg/detail/service_event_info__struct.hpp:34:11:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kservice_msgs::msg\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.579934] (detect_pkg) StderrLine: {'line': b'   34 | namespace \x1b[01;36m\x1b[Kmsg\x1b[m\x1b[K\n'}
+[4.580053] (detect_pkg) StderrLine: {'line': b'      |           \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[4.580172] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/jazzy/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_point__struct.hpp:30:11:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstatistics_msgs::msg\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.580292] (detect_pkg) StderrLine: {'line': b'   30 | namespace \x1b[01;36m\x1b[Kmsg\x1b[m\x1b[K\n'}
+[4.580420] (detect_pkg) StderrLine: {'line': b'      |           \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[4.591225] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:125:21:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Koffset_pub_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Koffset_sent_\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[4.591593] (detect_pkg) StderrLine: {'line': b'  125 |                     \x1b[01;31m\x1b[Koffset_pub_\x1b[m\x1b[K->publish(msg);\n'}
+[4.591854] (detect_pkg) StderrLine: {'line': b'      |                     \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.592058] (detect_pkg) StderrLine: {'line': b'      |                     \x1b[32m\x1b[Koffset_sent_\x1b[m\x1b[K\n'}
+[4.592784] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[01;32m\x1b[K main\x1b[m\x1b[K(int, char**)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.593302] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:160:87:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno matching function for call to \xe2\x80\x98\x1b[01m\x1b[Kmake_shared()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.593524] (detect_pkg) StderrLine: {'line': b'  160 | int main(int argc, char **argv){rclcpp::init(argc, argv);rclcpp::spin(\x1b[01;31m\x1b[Kstd::make_shared()\x1b[m\x1b[K);rclcpp::shutdown();return 0;}\n'}
+[4.593761] (detect_pkg) StderrLine: {'line': b'      |                                                                       \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~^~\x1b[m\x1b[K\n'}
+[4.593978] (detect_pkg) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/13/memory:80\x1b[m\x1b[K,\n'}
+[4.594157] (detect_pkg) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:169\x1b[m\x1b[K:\n'}
+[4.594295] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/13/bits/shared_ptr.h:1005:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Tp, class ... _Args> std::shared_ptr<typename std::enable_if<(! std::is_array< <template-parameter-1-1> >::value), _Tp>::type> std::\x1b[01;32m\x1b[Kmake_shared\x1b[m\x1b[K(_Args&& ...)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.594430] (detect_pkg) StderrLine: {'line': b' 1005 |     \x1b[01;36m\x1b[Kmake_shared\x1b[m\x1b[K(_Args&&... __args)\n'}
+[4.594552] (detect_pkg) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.594686] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/13/bits/shared_ptr.h:1005:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[4.594821] (detect_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:160:87:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  couldn\xe2\x80\x99t deduce template parameter \xe2\x80\x98\x1b[01m\x1b[K_Tp\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.594942] (detect_pkg) StderrLine: {'line': b'  160 | int main(int argc, char **argv){rclcpp::init(argc, argv);rclcpp::spin(\x1b[01;36m\x1b[Kstd::make_shared()\x1b[m\x1b[K);rclcpp::shutdown();return 0;}\n'}
+[4.595062] (detect_pkg) StderrLine: {'line': b'      |                                                                       \x1b[01;36m\x1b[K~~~~~~~~~~~~~~~~^~\x1b[m\x1b[K\n'}
+[4.619196] (-) TimerEvent: {}
+[4.719657] (-) TimerEvent: {}
+[4.820132] (-) TimerEvent: {}
+[4.920611] (-) TimerEvent: {}
+[5.021073] (-) TimerEvent: {}
+[5.121526] (-) TimerEvent: {}
+[5.222010] (-) TimerEvent: {}
+[5.322463] (-) TimerEvent: {}
+[5.422959] (-) TimerEvent: {}
+[5.523424] (-) TimerEvent: {}
+[5.623917] (-) TimerEvent: {}
+[5.724380] (-) TimerEvent: {}
+[5.824771] (-) TimerEvent: {}
+[5.925232] (-) TimerEvent: {}
+[6.025695] (-) TimerEvent: {}
+[6.126158] (-) TimerEvent: {}
+[6.226650] (-) TimerEvent: {}
+[6.327150] (-) TimerEvent: {}
+[6.352921] (detect_pkg) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/detect_node.dir/build.make:76: CMakeFiles/detect_node.dir/src/detect_node.cpp.o] Error 1\n'}
+[6.353624] (detect_pkg) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/detect_node.dir/all] Error 2\n'}
+[6.354255] (detect_pkg) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[6.360047] (detect_pkg) CommandEnded: {'returncode': 2}
+[6.375084] (detect_pkg) JobEnded: {'identifier': 'detect_pkg', 'rc': 2}
+[6.385695] (-) EventReactorShutdown: {}

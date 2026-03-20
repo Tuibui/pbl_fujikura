@@ -1,0 +1,4 @@
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:[m[K In member function ‘[01m[Kvoid DetectNode::[01;32m[Kprocess_frame[m[K()[m[K’:
+[01m[K/home/tuibui/pbl_fujikura/src/detect_pkg/src/detect_node.cpp:78:17:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kiy[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   78 |             int [01;35m[Kiy[m[K = static_cast<int>(target_rect.center.y);
+      |                 [01;35m[K^~[m[K
